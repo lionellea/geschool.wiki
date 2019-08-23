@@ -27,7 +27,7 @@
 3. ##### INSTALLATION && UPDATE
    1. INSTALLATION<br>
    <!-- Download the project on from the deposit **git** then type the following commands<br> -->
-   >`git clone https://github.com/lionellea/geschool.git``
+   >`git clone https://github.com/lionellea/geschool.git`
    >
    >compose install
    >
