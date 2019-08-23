@@ -9,7 +9,7 @@
    <span style="color:#337ab7">__N.B__:</span> ___For each new year do this operation.___
 
    >Go to the tab <span style="color:#337ab7">_"Classes > Add a class "_</span> to save the different classes. <br>
-   Here it is a question, for example, for the French-speaking section to register 6 classes, i. e. from <span style="color:#337ab7">SIL</span> to <span style="color:#337ab7">CM2</span>.___
+   ___Here it is a question, for example, for the French-speaking section to register 6 classes, from <span style="color:#337ab7">SIL</span> to <span style="color:#337ab7">CM2</span>.___
 
    >Go to the tab <span style="color:#337ab7">_"Rooms > Add a room"_</span> save the different rooms.<br>
    ___Here for example if you have 2 rooms for the <span style="color:#337ab7">SIL</span> the class will be <span style="color:#337ab7">SIL</span> and both saleles <span style="color:#337ab7">SIL 1</span> and <span style="color:#337ab7">SIL 2</span>. if you have only one SIL</span> for the moment you just put <span style="color:#337ab7">SIL</span>.___
